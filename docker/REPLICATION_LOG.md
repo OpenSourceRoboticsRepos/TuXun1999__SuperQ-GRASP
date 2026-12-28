@@ -137,3 +137,5 @@ A second computer (RTX 3090, 2 CPU cores, 24 GB of memory), upstream `main` at 1
 - **Two crashes of `baseline_comparison.py`**, chair2_real, distance 4, scale 2.5, only the CG+Depth method, without autograd. Over 8 views (seed 0) it stops
   with an AttributeError at line 225 (empty depth cloud). With the one view of the released script it stops with a ZeroDivisionError at line 369
   for 4 of the 10 seeds 0 to 9 (4, 7, 8, 9). With the two small changes given in the pull request all these runs end normally, with the same numbers in the others.
+- **Final test** from a fresh clone of this branch, with the files of the first download: 13 min, PASS, SuperQ-GRASP 6.30 / 1.55 / 11.88 again. CG+Mesh changed
+  (mRD 11.23 to 18.89, mNum 10.12 to 9.25) with the same seed, as seen before.
